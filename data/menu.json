@@ -1,0 +1,42 @@
+[
+  {
+    "kode": "M1",
+    "nama": "Motor jam pertama",
+    "harga": 3000
+  },
+  {
+    "kode": "M2",
+    "nama": "Motor jam berikutnya",
+    "harga": 2000
+  },
+  {
+    "kode": "C1",
+    "nama": "Mobil jam pertama",
+    "harga": 5000
+  },
+  {
+    "kode": "C2",
+    "nama": "Mobil jam berikutnya",
+    "harga": 4000
+  },
+  {
+    "kode": "V1",
+    "nama": "Valet",
+    "harga": 50000
+  },
+  {
+    "kode": "H1",
+    "nama": "Karcis hilang (motor)",
+    "harga": 25000
+  },
+  {
+    "kode": "H2",
+    "nama": "Karcis hilang (mobil)",
+    "harga": 50000
+  },
+  {
+    "kode": "I1",
+    "nama": "Inap per malam",
+    "harga": 30000
+  }
+]

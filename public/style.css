@@ -1,0 +1,22 @@
+:root{--a:#ca8a04;--a2:#fde68a;--ink:#1c1917;--bg:#f1f0ec;--line:#d9d6cc;--muted:#666}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.45 "Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+.bar{display:flex;justify-content:space-between;align-items:center;background:var(--ink);color:#f5f5f0;padding:9px 18px;font-size:13px}
+.bar b{font-size:15px}.bar code{background:rgba(255,255,255,.12);padding:1px 6px;color:var(--a2)}
+.bar nav a{color:#f5f5f0;margin-left:16px;text-decoration:none}.bar nav a.on{border-bottom:2px solid var(--a)}
+.wrap{display:grid;grid-template-columns:1fr 330px;gap:18px;padding:18px;max-width:1160px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;align-content:start}
+.item{background:#fff;border:1px solid var(--line);padding:10px 12px;display:flex;flex-direction:column;gap:5px}
+.item .kode{font:12px Consolas,monospace;color:var(--muted)}.item .nm{font-weight:600}.item .hg{color:var(--a);font-weight:600}
+.qty{display:flex;gap:4px;margin-top:auto}.qty button{width:28px;height:28px;border:1px solid var(--line);background:#f7f7f4;cursor:pointer}
+.qty input{width:44px;height:28px;text-align:center;border:1px solid var(--line);font:inherit}
+.receipt{background:#fffefa;border:1px solid var(--line);padding:16px;font:13px/1.5 Consolas,"Courier New",monospace;align-self:start}
+.receipt h2{font-size:14px;text-align:center;margin:0}.receipt .c{text-align:center;color:var(--muted)}
+.receipt hr{border:0;border-top:1px dashed #aaa;margin:10px 0}.l{display:flex;justify-content:space-between}.tot{font-weight:700}
+.receipt input{width:100%;font:inherit;padding:6px;border:1px solid var(--line);margin:6px 0}
+.receipt button{width:100%;padding:10px;border:0;background:var(--a);color:#fff;font-weight:700;cursor:pointer}
+.msg{max-width:1160px;margin:12px auto 0;padding:9px 14px;background:#fff;border-left:4px solid var(--a)}.msg.err{border-color:#b91c1c;color:#b91c1c}
+.page{max-width:880px;margin:18px auto;padding:0 18px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line)}th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}
+th{font-size:12px;color:var(--muted)}a{color:var(--a)}
+@media(max-width:820px){.wrap{grid-template-columns:1fr}}
