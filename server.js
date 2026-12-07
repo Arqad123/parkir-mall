@@ -5,6 +5,7 @@ const menu = require('./data/menu.json');
 const { simpan, daftar, ambil, BUCKET } = require('./lib/Storage');
 
 const app = express();
+require('./lib/auth')(app, { brand: 'Parkir Mall Ratu Indah', warna: '#ca8a04', slogan: 'Bayar karcis di gerbang keluar dengan cepat.', loginBg: '', aksi: {'/simpan':'Menyimpan transaksi'} });
 app.use(express.urlencoded({ extended: true }));
 app.use(express.static(__dirname + '/public'));
 const PORT = process.env.APP_PORT || 3004;
@@ -18,7 +19,7 @@ function halaman(isi, aktif, pesan = '') {
   <title>Parkir Mall Ratu Indah</title><link rel="stylesheet" href="/style.css"></head><body>
   <div class="bar"><div><b>Parkir Mall Ratu Indah</b> &middot; Gerbang keluar <code>${esc(REPLIKA)}</code></div>
   <nav><a href="/" class="${aktif === 'baru' ? 'on' : ''}">Pembayaran</a><a href="/riwayat" class="${aktif === 'riwayat' ? 'on' : ''}">Riwayat</a></nav></div>
-  ${pesan}${isi}</body></html>`;
+  ${aktif === 'baru' ? `<section class="hero"><div class="hin"><div><h2>Selamat Jalan, Terima Kasih</h2><p>Bayar karcis di gerbang keluar dengan cepat.</p><div class="chips"><span>Kapasitas 1.200 kendaraan</span><span>24 jam</span><span>Gerbang B</span></div></div><svg viewBox="0 0 150 150"><path d="M15 95l15-40c3-8 10-12 18-12h54c8 0 15 4 18 12l15 40v25H15z"/><circle cx="42" cy="120" r="13" fill="rgba(0,0,0,.35)"/><circle cx="108" cy="120" r="13" fill="rgba(0,0,0,.35)"/><rect x="40" y="55" width="70" height="25" rx="4" fill="rgba(0,0,0,.2)"/></svg></div></section>` : ''}${pesan}${isi}</body></html>`;
 }
 
 app.get('/', (req, res) => {
